@@ -1,0 +1,47 @@
+###结构说明
+#### 页面主要框架
+	1. head.php(头部引用css/js)
+	2. header.php(网页头部)
+	3. footer.php(网页脚部)
+	4. nav.php(网页导航)
+		5. nav-login.php(处于登录状态)
+		6. nav-logout.php(处于登出状态)
+#### 网站主要框架
+	1. login.php(登录页面)
+	2. reg.php(登录信息验证)*
+	3. session.php(是否处于登录状态验证)*
+	4. db_config.php(连接数据库)
+	5. index.php(首页)
+	6. askoff.php(请假页面)
+#### CSS
+	1. normalize.css (保证跨浏览器的高度一致性)
+	2. style.css(全局样式)
+	3. font-awesome.min.css(图标)
+	4. 	bootstrap.min.css
+	5. 	bootstrap-datetimepicker.css(日期选择)
+	6. 	bootstrap-vertical-menu.css(导航栏)
+	7. awesome-bootstrap-checkbox.css(选择框)
+	8. login.css
+	9. askoff.css
+	10. info.css
+	11. swipebox.min.css(图片灯箱)
+####  JS
+	1. bootstrap.min.js
+	2. jquery.min.js
+	3. bootstrap-datetimepicker.js(日期选择)
+	4. jquery.swipebox.min.js(图片灯箱)
+	5. modernizr.js(兼容性)
+	6. respond.min.js(兼容性)
+	7. jquery.cookie.js(记录cookie)
+	8. askoff.js
+	9. info.js
+	10. login.js
+#### lib (这个文件夹是ez-sql数据库操作类)
+####  image
+	1. cd-icon-开头的svg文件以及loader.gif为“图片灯箱”所需
+	2. 两张校历图片
+	3. home.png
+	4. tx.png
+#### font
+	1. FontAwesome的一系列字体文件
+	2. glyphicons的字体文件暂时删除（有备份），好像没有用到
