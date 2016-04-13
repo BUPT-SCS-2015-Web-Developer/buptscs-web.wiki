@@ -55,6 +55,14 @@
 
 # 网页源码与数据通信结构
 
+## Dashboard
+
+直接从`GetQuestionnaireInfo.php`里请求一个json数据，绘制Dashboard页面。服务器会根据用户类型决定是否给出创建问卷的按钮。
+
+## 获取某个人的问卷填写情况
+
+该文件直接返回一个json，json内容是用户填写过的和未填写的问卷ID和Title。json结构为：`{"filled":[{"ID":"570e5cf67d1cf","Title":"winjian1"}],"unfilled":[{"ID":"570e5cf1ddbda","Title":"winjian2"}]}`。
+
 ## 发布问卷
 
 前端网页文件为`CreateQuestionnaire.html`，后端文件为`CreateQuestionnaireHandler.php`。
